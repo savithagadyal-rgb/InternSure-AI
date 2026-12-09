@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InternSure AI | Company Verification</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">IS</span><span>InternSure <b>AI</b></span></a>
+    <span class="top-note">AGENTIC AI · COMPANY CHECK</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> MAKE INFORMED CAREER DECISIONS</div>
+      <h1>Verify before<br><span>you apply.</span></h1>
+      <p class="hero-copy">The Company Verification Agent reviews website and recruiter-domain evidence, then explains what you should verify next.</p>
+      <div class="trust-note">Evidence-based screening — not an official fraud determination.</div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div>
+          <p class="step-label">COMPANY VERIFICATION · MODULE 01</p>
+          <h2>Enter company details</h2>
+          <p class="muted">Enter the details shown in the job or internship offer.</p>
+        </div>
+        <div class="shield">✓</div>
+      </div>
+
+      <form id="jobForm">
+        <label for="companyName">Company name <span class="required">*</span></label>
+        <input id="companyName" required placeholder="Example: ABC Technologies">
+
+        <div class="two-col">
+          <div>
+            <label for="website">Company website <span class="optional">OPTIONAL</span></label>
+            <input id="website" type="text" placeholder="https://company.com">
+          </div>
+          <div>
+            <label for="email">Recruiter email <span class="optional">OPTIONAL</span></label>
+            <input id="email" type="email" placeholder="recruiter@company.com">
+          </div>
+        </div>
+
+        <label for="jobText">Job / internship details <span class="optional">OPTIONAL</span></label>
+        <textarea id="jobText" placeholder="Paste the role, stipend, responsibilities or offer details..."></textarea>
+        <div class="hint">Do not enter passwords, bank details, Aadhaar numbers or other sensitive personal information.</div>
+
+        <button id="analyzeBtn" type="submit"><span>Run company agent</span><span aria-hidden="true">→</span></button>
+        <p class="privacy">The LLM reviews only the details you provide. It does not independently confirm company registration or recruiter employment.</p>
+      </form>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite"></section>
+
+    <section class="how">
+      <p class="step-label">LANGGRAPH WORKFLOW</p>
+      <div class="how-grid">
+        <article><span>01</span><h3>Website check</h3><p>Checks whether the supplied website responds.</p></article>
+        <article><span>02</span><h3>Domain comparison</h3><p>Compares the recruiter email domain with the website domain.</p></article>
+        <article><span>03</span><h3>AI explanation</h3><p>The LLM explains the evidence and suggests follow-up checks.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>InternSure AI · Student project prototype · Verify independently before taking action</footer>
+  <script src="script.js"></script>
+</body>
+</html>

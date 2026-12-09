@@ -1,0 +1,7 @@
+flask
+flask-cors
+langgraph
+openai
+python-dotenv
+requests
+beautifulsoup4
